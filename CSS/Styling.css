@@ -1,3 +1,7 @@
+body {
+  cursor: url('Images/PinkHibiscusFlower.png'), auto;
+}
+
 ul {
   list-style-type: none;
   margin: 0;
