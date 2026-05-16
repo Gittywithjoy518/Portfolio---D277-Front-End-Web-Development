@@ -1,24 +1,22 @@
 body {
-  cursor: url('Images/PinkHibiscusFlower.png'), auto;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 22px;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 20px;
 }
 
-ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+nav a:hover {
+  display: block;
+  color: #48a18f;
   width: 200px;
+  padding: 2px 4px;
   background-color: #d7d7d7;
 }
 
-li a {
-  display: block;
-  color: rgb(102, 162, 246);
-  padding: 8px 16px;
-  text-decoration: none;
-}
-
-/*hover color change*/
-li a:hover {
-  background-color: #60afe7;
-  color: white;
-}
+ul {
+  list-style-type: '🌴';
+  margin: 5px;
+  padding: 5px;
+  width: 200px;
+  background-color: #d7d7d7;}
