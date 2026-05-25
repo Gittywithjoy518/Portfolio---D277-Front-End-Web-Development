@@ -9,6 +9,46 @@
     <header>
         <h1>Contact Us</h1>
     </header>
+
+    <style>
+        form {
+        border-radius: 5px;
+        background-color: #aed8f4;;
+        padding: 20px;
+            }
+        input[type=text], select {
+            width: auto;
+            padding: 15px;
+            margin: 3px 0;
+            display: inline-block;
+            border: 4px solid #f598b1;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+        input[type=submit] {
+        width: auto;
+        padding: 15px;
+        margin: 3px 0;
+        display: inline-block;
+        border: 4px solid #f598b1;            
+        border-radius: 6px;
+        box-sizing: border-box;
+        }
+
+        textarea {
+            width: auto;
+            padding: 15px;
+            margin: 3px 0;
+            display: inline-block;
+            border: 4px solid #f598b1;
+            border-radius: 6px;
+            box-sizing: border-box;
+        }
+
+        input[type=submit]:hover {
+        background-color: #60f4db;
+        }
+        </style>
     <form>
         <label for="fname">First Name:</label><br>
         <input type="text" id="fname" name="fname" required placeholder="Catherine"><br><br>
@@ -17,14 +57,15 @@
         <input type="text" id="lname" name="lname" required placeholder="Zeta-Jones"><br><br>
 
         <label for="email">Email:</label><br>
-        <input type="email" id="email" name="email" required><br><br>
+        <input type="text" id="email" name="email" required placeholder="c.zeta-jones@example.com"><br><br>
 
         <label for="confirm_email">Confirm Email:</label><br>
-        <input type="email" id="confirm_email" name="confirm_email" required><br><br>
+        <input type="text" id="confirm_email" name="confirm_email" required><br><br>
 
         <label for="question">Question:</label><br>
-        <textarea id="question" name="question" rows="4" cols="50" required></textarea><br><br>
+        <textarea id="question" name="question" rows="4" cols="50" required placeholder="Tell us about your visit!"></textarea><br><br>
 
         <input type="submit" value="Submit">
+      
     </form>
 </html>
