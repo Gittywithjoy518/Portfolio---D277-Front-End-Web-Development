@@ -131,3 +131,11 @@ table {
   align-items: center;
   margin-bottom: 20px;
 }
+
+.prez {
+  border: 2px double;
+  border-radius: 10px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
