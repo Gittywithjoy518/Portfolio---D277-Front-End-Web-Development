@@ -1,9 +1,22 @@
 body {
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: Verdana, sans-serif;
   font-size: 22px;
   background-color: #aed8f4;
   margin: 0;
   padding: 20px;
+}
+
+h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-30%);
+  font-family: 'Lucida Handwriting', cursive;
+  font-size: 40px;
+  color: #1c957d;
+}
+
+h2 {
+  font-family: 'Gill Sans', sans-serif;
 }
 
 nav a:hover {
@@ -12,6 +25,33 @@ nav a:hover {
   width: 200px;
   padding: 2px 4px;
   background-color: #d7d7d7;
+}
+
+#liliuokalani {
+  border: 2px double;
+  border-radius: 5px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.queen-blurb {
+  display: block;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+audio {
+  display: block;
+  margin: 20px auto;
+}
+
+#cityscape {
+  border: 2px double;
+  border-radius: 10px;
+  float: left;
+  width: 50%;
 }
 
 ul {
@@ -50,5 +90,44 @@ li a:hover::not(.active) {
 }
 
 table {
-    margin:auto
+    margin: auto;
+}
+
+#coastline {
+  border: 2px double;
+  border-radius: 5px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#hilo-map {
+  border: 2px double;
+  border-radius: 5px;
+}
+#hilo-waterfall {
+  border: 2px double;
+  border-radius: 5px;
+}
+.hilo-beauty {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.kailua-general {
+  float: left;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.kailua-zoom {
+  float: right;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
 }
