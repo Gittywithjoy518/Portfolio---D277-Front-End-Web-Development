@@ -5,8 +5,7 @@ pages:
   - apk add --no-cache rsync
   script:
   - mkdir -p public
-  - rsync -av --exclude=public ./ public/ --exclude='.git' --exclude='.gitlab-ci.yml'
-  - mv .public public
+  - rsync -av --exclude=public ./ public/
   artifacts:
     paths:
     - public
