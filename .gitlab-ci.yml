@@ -1,9 +1,11 @@
 pages:
   stage: deploy
+  image: alpine:latest
+  before_script:
+  - apk add --no-cache rsync
   script:
-  - mkdir .public
-  - cp -r * .public
-  - mv .public public
+  - mkdir -p public
+  - rsync -av --exclude=public ./ public/
   artifacts:
     paths:
     - public
