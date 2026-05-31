@@ -1,0 +1,151 @@
+body {
+  font-family: Verdana, sans-serif;
+  font-size: 22px;
+  background-color: #aed8f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-30%);
+  font-family: 'Lucida Handwriting', cursive;
+  font-size: 40px;
+  color: #1c957d;
+}
+
+h2 {
+  font-family: 'Gill Sans', sans-serif;
+}
+
+nav a:hover {
+  display: block;
+  color: #48a18f;
+  width: 200px;
+  padding: 2px 4px;
+  background-color: #d7d7d7;
+}
+
+a:visited
+{
+  color: #7c67c2;;
+}
+
+#liliuokalani {
+  border: 2px double;
+  border-radius: 5px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.queen-blurb {
+  display: block;
+  text-align: center;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+audio {
+  display: block;
+  margin: 20px auto;
+}
+
+#cityscape {
+  border: 2px double;
+  border-radius: 10px;
+  float: left;
+  width: 50%;
+}
+
+ul {
+  list-style-type: '🌴';
+  margin: 10px;
+  padding: 10px;
+  width: 200px;
+  background-color: #e6e3f9d9;}
+
+li a {
+  display: block;
+  color: #076ddb;
+  padding: 2px 4px;
+  text-decoration: none;
+}
+
+li a.active {
+  background-color: #1c957d;;
+  color:#e9fffb
+}
+
+li a:hover::after {
+  content: ' 🌺';
+}
+
+li a:hover::not(.active) {
+  background-color: #80a8f3;
+  color:#80a8f3
+}
+
+.info {
+  background-color: #c4e4de;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+table {
+    margin: auto;
+}
+
+#coastline {
+  border: 2px double;
+  border-radius: 5px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#hilo-map {
+  border: 2px double;
+  border-radius: 5px;
+}
+#hilo-waterfall {
+  border: 2px double;
+  border-radius: 5px;
+}
+.hilo-beauty {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.kailua-general {
+  float: left;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.kailua-zoom {
+  float: right;
+  width: 50%;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.prez {
+  border: 2px double;
+  border-radius: 10px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.reference {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
