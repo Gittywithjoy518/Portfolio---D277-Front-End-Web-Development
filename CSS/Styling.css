@@ -27,6 +27,11 @@ nav a:hover {
   background-color: #d7d7d7;
 }
 
+a:visited
+{
+  color: #7c67c2;;
+}
+
 #liliuokalani {
   border: 2px double;
   border-radius: 5px;
@@ -138,4 +143,9 @@ table {
   position: relative;
   left: 50%;
   transform: translateX(-50%);
+}
+.reference {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
 }
